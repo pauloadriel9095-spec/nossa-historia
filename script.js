@@ -3,6 +3,7 @@ const enterButton=document.getElementById("enterSite");
 const openButton=document.getElementById("openLetter");
 const letter=document.getElementById("letterText");
 const envelope=document.getElementById("envelope");
+const closeLetterButton=document.getElementById("closeLetter");
 const playerWrap=document.getElementById("playerWrap");
 const musicPlayer=document.getElementById("musicPlayer");
 const nowPlaying=document.getElementById("nowPlaying");
@@ -32,24 +33,31 @@ closePlayer.addEventListener("click",()=>{
   playerWrap.hidden=true;
 });
 
+function closeLetter(){
+  letter.setAttribute("hidden","");
+  letter.classList.remove("is-opening");
+  envelope.classList.remove("is-open");
+  document.body.classList.remove("letter-reading");
+  openButton.setAttribute("aria-expanded","false");
+  openButton.innerHTML='Abrir minha carta <span>♥</span>';
+}
+function openLetter(){
+  envelope.classList.add("is-open");
+  letter.removeAttribute("hidden");
+  document.body.classList.add("letter-reading");
+  letter.classList.remove("is-opening");
+  void letter.offsetWidth;
+  letter.classList.add("is-opening");
+  openButton.setAttribute("aria-expanded","true");
+  openButton.innerHTML='Fechar minha carta <span>♡</span>';
+}
 openButton.addEventListener("click",()=>{
-  const closed=letter.hasAttribute("hidden");
-  if(closed){
-    envelope.classList.add("is-open");
-    letter.removeAttribute("hidden");
-    letter.classList.remove("is-opening");
-    void letter.offsetWidth;
-    letter.classList.add("is-opening");
-    openButton.setAttribute("aria-expanded","true");
-    openButton.innerHTML='Fechar minha carta <span>♡</span>';
-    window.setTimeout(()=>letter.scrollIntoView({behavior:"smooth",block:"start"}),420);
-  }else{
-    letter.setAttribute("hidden","");
-    letter.classList.remove("is-opening");
-    envelope.classList.remove("is-open");
-    openButton.setAttribute("aria-expanded","false");
-    openButton.innerHTML='Abrir minha carta <span>♥</span>';
-  }
+  if(letter.hasAttribute("hidden")) openLetter();
+  else closeLetter();
+});
+closeLetterButton.addEventListener("click",closeLetter);
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&!letter.hasAttribute("hidden"))closeLetter();
 });
 
 document.body.classList.add("locked","reveal-ready");
