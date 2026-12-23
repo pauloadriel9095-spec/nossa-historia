@@ -125,17 +125,17 @@
           <p class="chapter">A foto e o nosso namoro</p>
           <h3>A música daquele momento</h3>
           <p>Essa foi a música que postamos junto com nossa primeira foto e quando assumimos nosso namoro.</p>
-          <a class="button music-button" href="https://www.youtube.com/watch?v=YH_uPZDgAiQ" target="_blank" rel="noopener noreferrer">▶ Ouvir no YouTube <span>↗</span></a>
+          <button class="button music-button" type="button" data-video="YH_uPZDgAiQ" data-start="0">▶ Tocar aqui mesmo <span>♫</span></button>
         </article>
         <article class="music-card" data-reveal>
           <span class="music-number">02</span>
           <p class="chapter">Uma música que me lembra você</p>
           <h3>A nossa lembrança</h3>
           <p>Essa me faz lembrar da gente. Deixei o vídeo preparado para começar em 1 minuto e 2 segundos, como eu queria.</p>
-          <a class="button music-button" href="https://www.youtube.com/watch?v=VnPB-H7Zo7Y&amp;t=62s" target="_blank" rel="noopener noreferrer">▶ Ouvir a partir de 1:02 <span>↗</span></a>
+          <button class="button music-button" type="button" data-video="VnPB-H7Zo7Y" data-start="62">▶ Tocar a partir de 1:02 <span>♫</span></button>
         </article>
       </div>
-      <p class="music-note">As músicas abrem diretamente no YouTube. É só tocar no botão e dar play. ❤️</p>
+      <div class="player-wrap" id="playerWrap" hidden><div class="player-heading"><span id="nowPlaying">Tocando para nós dois ❤️</span><button id="closePlayer" type="button" aria-label="Fechar player">×</button></div><div class="video-frame"><iframe id="musicPlayer" title="Nossa música" src="" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div></div><p class="music-note">A música toca aqui mesmo, sem sair do nosso cantinho. ❤️</p>
     </section>
 
     <section class="closing section-wrap" id="linha-do-tempo" data-reveal>
@@ -152,7 +152,7 @@
         <h2>Uma carta<br><em>para você.</em></h2>
         <p class="letter-teaser">Escrevi essas palavras pensando em nós. Quero que você leia com calma, como se eu estivesse aí, falando tudo isso pertinho de você.</p>
         <button class="button" id="openLetter" type="button" aria-expanded="false" aria-controls="letterText">Abrir minha carta <span>♥</span></button>
-        <article class="letter-text" id="letterText" hidden>
+        <div class="envelope" id="envelope"><div class="envelope-flap"></div><div class="envelope-front"><span>♥</span><small>UMA CARTA PARA MINHA PAM</small></div><article class="letter-text" id="letterText" hidden>
           <h3>❤️ Nossa história: eu, você e os planos de Deus.</h3>
           <p>Minha Pam, se eu pudesse escolher uma maneira de começar essa história, seria dizendo que nem sempre as coisas acontecem da maneira que a gente imagina, mas eu acredito que Deus sabe exatamente o que faz.</p>
           <p>Quando olho para trás e lembro de tudo o que vivemos, percebo quantas coisas aconteceram até chegarmos aqui. Nossa história teve momentos lindos, momentos de dúvidas, afastamentos e sentimentos que, mesmo com o passar do tempo, nunca foram simplesmente esquecidos.</p>
@@ -171,7 +171,7 @@
           <p>Eu te amo, minha Pam! Que essa seja apenas a primeira de muitas histórias que ainda vamos viver juntos.</p>
           <p><strong>Eu, você e Deus. Hoje, amanhã e em todos os capítulos que ainda estão por vir. ❤️</strong></p>
           <p class="letter-signoff">Com amor, do seu namorado, Adriel.</p>
-        </article>
+        </article></div>
       </div>
     </section>
   </main>
