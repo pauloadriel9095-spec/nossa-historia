@@ -23,7 +23,7 @@ function playTrack(id,start,title){
 document.querySelectorAll(".music-button").forEach(button=>{
   button.addEventListener("click",()=>{
     const start=Number(button.dataset.start||0);
-    const title=start===62?"Nossa música — começando em 1:02 ❤️":"A música da nossa primeira foto ❤️";
+    const title=start===66?"Amar você ❤️":"Nossa música ❤️";
     playTrack(button.dataset.video,start,title);
   });
 });
