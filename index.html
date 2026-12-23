@@ -3,20 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#7d2945">
-  <meta name="description" content="Nossa história: Adriel e Pamela. Eu, você e os planos de Deus.">
-  <title>Adriel & Pamela — Nossa História</title>
+  <meta name="theme-color" content="#6f1838">
+  <meta name="description" content="Uma história que eu quero guardar para sempre: eu e minha Pam.">
+  <title>Eu & Pam — Nossa História</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-card">
+      <span class="intro-heart">♥</span>
+      <p class="eyebrow">UM PRESENTE FEITO POR MIM, PARA VOCÊ</p>
+      <h1>Oi, minha <em>Pam.</em></h1>
+      <p>Preparei um cantinho para a gente reviver alguns dos momentos mais especiais da nossa história.</p>
+      <button class="button button-light" id="enterSite" type="button">Entrar na nossa história <span>♥</span></button>
+      <small>Se puder, abra com o som ligado. ❤️</small>
+    </div>
+  </div>
+
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#inicio">A <span>♥</span> P</a>
+    <a class="brand" href="#inicio" aria-label="Voltar ao início">A <span>♥</span> P</a>
     <nav aria-label="Navegação principal">
       <a href="#memorias">Memórias</a>
       <a href="#linha-do-tempo">Nossa história</a>
+      <a href="#musicas">Nossas músicas</a>
       <a href="#carta">Carta</a>
     </nav>
   </header>
@@ -24,110 +37,140 @@
   <main>
     <section class="hero" id="inicio">
       <div class="hero-glow"></div>
-      <p class="eyebrow">UMA HISTÓRIA, DOIS CORAÇÕES E A FÉ EM DEUS</p>
-      <h1>Adriel <span>&</span><br>Pamela</h1>
-      <p class="hero-subtitle">Eu, você e os planos de Deus.</p>
-      <p class="hero-copy">Algumas histórias não começam quando duas pessoas se encontram.<br>Às vezes, começam muito antes, nos pequenos detalhes.</p>
-      <a class="button" href="#memorias">Relembrar nossa história <span>↓</span></a>
+      <p class="eyebrow" data-reveal>UMA HISTÓRIA, DOIS CORAÇÕES E DEUS GUIANDO CADA PASSO</p>
+      <h1 data-reveal>Eu <span>&</span><br>minha Pam</h1>
+      <p class="hero-subtitle" data-reveal>Eu, você e os planos de Deus.</p>
+      <p class="hero-copy" data-reveal>Tem lembranças que eu nunca quero esquecer.<br>E algumas delas estão guardadas aqui, com todo o meu carinho.</p>
+      <a class="button" href="#memorias" data-reveal>Vem relembrar comigo <span>↓</span></a>
       <div class="floating-heart heart-one">♥</div>
       <div class="floating-heart heart-two">♡</div>
+      <div class="floating-heart heart-three">♥</div>
     </section>
 
-    <section class="intro section-wrap" id="memorias">
+    <section class="intro section-wrap" id="memorias" data-reveal>
       <p class="eyebrow">CAPÍTULO POR CAPÍTULO</p>
       <h2>Pequenos momentos,<br><em>grandes lembranças.</em></h2>
-      <p class="section-lead">Cada fotografia guarda um pedacinho do caminho que nos trouxe até aqui.</p>
+      <p class="section-lead">Cada foto me faz lembrar de um pedacinho do caminho que nos trouxe até aqui.</p>
     </section>
 
     <section class="memory feature section-wrap" id="primeira-memoria">
-      <div class="memory-photo tall">
-        <img src="fotos/primeira-foto-praca.webp" alt="Registro da primeira fotografia de Adriel e Pamela na praça">
-        <span class="photo-label">Nossa primeira foto</span>
+      <div class="memory-photo tall" data-reveal>
+        <img src="fotos/primeira-foto-praca.webp" alt="Nossa primeira foto juntos na praça">
+        <span class="photo-label">Nossa primeira foto ❤️</span>
       </div>
-      <div class="memory-text">
+      <div class="memory-text" data-reveal>
         <span class="chapter">01 · O começo</span>
-        <h2>Onde tudo<br><em>começou.</em></h2>
-        <p>Um dia antes da viagem de Adriel para São Paulo, em fevereiro de 2025, vocês passaram a tarde conversando e tiraram a primeira foto juntos, na praça.</p>
-        <p>No dia seguinte, 8 de fevereiro, também foi o aniversário de Pamela — e essa lembrança ficou marcada por uma mensagem especial de feliz aniversário.</p>
-        <blockquote>“Quem diria que aquela primeira fotografia na praça seria uma das lembranças do começo da nossa história?”</blockquote>
+        <h2>Aquela tarde<br><em>na praça.</em></h2>
+        <p>Eu lembro dessa foto com muito carinho. Foi um dia antes de eu viajar para São Paulo, em 2025. A gente passou a tarde conversando e acabou tirando nossa primeira foto juntos, ali na praça.</p>
+        <p>Essa também foi a foto que usei para te desejar feliz aniversário, no dia 8 de fevereiro. Talvez parecesse só mais um registro naquele momento, mas hoje ela representa o começo de uma lembrança que eu guardo com muito carinho.</p>
+        <blockquote>“Eu não imaginava tudo o que ainda viveríamos, mas gosto de pensar que nossa história já estava começando ali.”</blockquote>
       </div>
     </section>
 
     <section class="memory reverse section-wrap">
-      <div class="memory-photo">
-        <img src="fotos/selfie-inicio.webp" alt="Adriel e Pamela sorrindo juntos em uma fotografia antiga">
+      <div class="memory-photo" data-reveal>
+        <img src="fotos/selfie-inicio.webp" alt="Uma das nossas primeiras lembranças juntos">
       </div>
-      <div class="memory-text">
+      <div class="memory-text" data-reveal>
         <span class="chapter">02 · As primeiras lembranças</span>
-        <h2>Antes de imaginar<br><em>o que viria.</em></h2>
-        <p>Vieram os registros, os sorrisos e aqueles momentos que, com o passar do tempo, ganharam um significado ainda maior.</p>
+        <h2>Os registros que<br><em>ficaram comigo.</em></h2>
+        <p>Eu gosto de olhar essas fotos e lembrar de como tudo foi acontecendo. Às vezes, são os momentos mais simples que acabam ganhando um espaço enorme no coração da gente.</p>
       </div>
     </section>
 
     <section class="memory section-wrap">
-      <div class="memory-photo">
-        <img src="fotos/onibus.webp" alt="Fotografia de Adriel no ônibus, com Pamela sentada atrás">
-        <span class="photo-label">Ela já estava por perto</span>
+      <div class="memory-photo" data-reveal>
+        <img src="fotos/onibus.webp" alt="Registro do passeio escolar no ônibus">
+        <span class="photo-label">Nosso tempo de escola</span>
       </div>
-      <div class="memory-text">
-        <span class="chapter">03 · Um detalhe que hoje importa</span>
-        <h2>Mesmo sem saber,<br><em>já estávamos perto.</em></h2>
-        <p>Naquela época, vocês nem se falavam direito e ainda não tinham intimidade. Pamela estava sentada atrás de Adriel no ônibus — pertinho, mesmo quando a história de vocês ainda nem tinha começado de verdade.</p>
-        <blockquote>“Às vezes, Deus aproxima duas pessoas muito antes de elas perceberem o motivo.”</blockquote>
+      <div class="memory-text" data-reveal>
+        <span class="chapter">03 · Antes de tudo começar</span>
+        <h2>O passeio escolar<br><em>e o nosso começo.</em></h2>
+        <p>Essa foto me leva de volta ao passeio escolar, quando a gente estava no 3º ano, quase concluindo os estudos. Naquela época, ainda tinha muita coisa pela frente e, no final do ano, foi quando começamos a conversar de verdade.</p>
+        <blockquote>“É engraçado olhar para trás e perceber que uma história tão importante para mim começou com conversas simples.”</blockquote>
       </div>
     </section>
 
     <section class="collage-section section-wrap">
-      <div class="collage-copy">
+      <div class="collage-copy" data-reveal>
         <span class="chapter">04 · Guardado com carinho</span>
-        <h2>Um pedacinho<br><em>daquela época.</em></h2>
-        <p>Uma colagem de fotos, frases e lembranças que registra os sentimentos daquele tempo.</p>
+        <h2>Um pedacinho<br><em>da nossa história.</em></h2>
+        <p>Eu queria reunir essas lembranças em um lugar só, para a gente poder voltar aqui e reviver tudo sempre que der saudade.</p>
       </div>
-      <img class="collage-img" src="fotos/colagem-memorias.webp" alt="Colagem de lembranças e declarações de carinho">
+      <img class="collage-img" src="fotos/colagem-memorias.webp" alt="Colagem de lembranças e declarações de carinho" data-reveal>
     </section>
 
     <section class="shopping section-wrap">
-      <div class="center-heading">
+      <div class="center-heading" data-reveal>
         <span class="chapter">05 · Uma nova lembrança</span>
         <h2>Nosso sábado<br><em>no shopping.</em></h2>
-        <p>Como não foi possível sair no domingo, vocês reservaram o sábado para passar o dia juntos. Foi a primeira experiência de vocês no shopping, com um BK, conversas e outros momentos que fizeram daquele dia uma lembrança especial.</p>
+        <p>Como não deu para sair no domingo, a gente reservou o sábado para ficar junto. Foi nossa primeira experiência no shopping, teve BK, conversa e vários pequenos momentos que fizeram aquele dia ser especial para mim.</p>
       </div>
       <div class="photo-grid">
-        <figure><img src="fotos/shopping-selfie-1.webp" alt="Adriel e Pamela sorrindo juntos no shopping"><figcaption>Um sorriso que virou lembrança.</figcaption></figure>
-        <figure><img src="fotos/shopping-selfie-2.webp" alt="Selfie de Adriel e Pamela no shopping"><figcaption>Mais um registro do nosso dia.</figcaption></figure>
-        <figure class="wide"><img src="fotos/shopping-bk.webp" alt="Pamela usando o celular durante a visita ao Burger King"><figcaption>Nosso momento no BK. 🍔</figcaption></figure>
+        <figure data-reveal><img src="fotos/shopping-selfie-1.webp" alt="Nossa selfie no shopping"><figcaption>Um sorriso que virou lembrança.</figcaption></figure>
+        <figure data-reveal><img src="fotos/shopping-selfie-2.webp" alt="Mais uma selfie nossa no shopping"><figcaption>Mais um registro do nosso dia.</figcaption></figure>
+        <figure class="wide" data-reveal><img src="fotos/shopping-bk.webp" alt="Nosso momento durante a visita ao Burger King"><figcaption>Nosso momento no BK. 🍔</figcaption></figure>
       </div>
     </section>
 
-    <section class="closing section-wrap" id="linha-do-tempo">
-      <p class="eyebrow">E A HISTÓRIA CONTINUA...</p>
+    <section class="music-section section-wrap" id="musicas">
+      <div class="center-heading" data-reveal>
+        <span class="chapter">06 · Quando a música lembra a gente</span>
+        <h2>Tem música que<br><em>tem a nossa cara.</em></h2>
+        <p>Essas duas músicas fazem parte de momentos que eu não quero esquecer. Escolhe uma e vem lembrar comigo.</p>
+      </div>
+      <div class="music-grid">
+        <article class="music-card" data-reveal>
+          <span class="music-number">01</span>
+          <p class="chapter">A foto e o nosso namoro</p>
+          <h3>A música daquele momento</h3>
+          <p>Essa foi a música que postamos junto com nossa primeira foto e quando assumimos nosso namoro.</p>
+          <button class="button music-button" type="button" data-video="YH_uPZDgAiQ" data-start="0">Tocar essa música <span>♫</span></button>
+        </article>
+        <article class="music-card" data-reveal>
+          <span class="music-number">02</span>
+          <p class="chapter">Uma música que me lembra você</p>
+          <h3>A nossa lembrança</h3>
+          <p>Essa me faz lembrar da gente. Deixei o vídeo preparado para começar em 1 minuto e 2 segundos, como eu queria.</p>
+          <button class="button music-button" type="button" data-video="VnPB-H7Zo7Y" data-start="62">Começar em 1:02 <span>♫</span></button>
+        </article>
+      </div>
+      <div class="player-wrap" id="playerWrap" hidden>
+        <div class="player-heading"><span id="nowPlaying">Tocando para nós dois</span><button id="closePlayer" type="button" aria-label="Fechar player">×</button></div>
+        <div class="video-frame"><iframe id="musicPlayer" title="Player das nossas músicas" src="" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      </div>
+      <p class="music-note">O som começa quando você toca em “Entrar” ou escolhe uma música. O navegador pode bloquear a reprodução automática sem essa interação.</p>
+    </section>
+
+    <section class="closing section-wrap" id="linha-do-tempo" data-reveal>
+      <p class="eyebrow">E A NOSSA HISTÓRIA CONTINUA...</p>
       <h2>Ainda temos<br><em>tantos capítulos.</em></h2>
-      <p>Do passado ao nosso novo começo. Que Deus continue guiando cada passo, cada escolha e cada sonho que vamos construir juntos.</p>
+      <p>Eu não sei tudo o que o futuro guarda para nós, mas quero continuar construindo boas lembranças ao seu lado. Que Deus guie cada passo, cada escolha e cada sonho nosso.</p>
       <div class="heart-seal">♥</div>
-      <p class="signature">Adriel & Pamela</p>
+      <p class="signature">Com carinho, eu e você. ❤️</p>
     </section>
 
     <section class="letter section-wrap" id="carta">
-      <div class="letter-inner">
+      <div class="letter-inner" data-reveal>
         <p class="eyebrow">COM AMOR, PARA MINHA PAM</p>
         <h2>Uma carta<br><em>para você.</em></h2>
-        <p class="letter-teaser">Algumas palavras merecem ser lidas com calma. Esta carta fica aqui, guardada para você voltar sempre que quiser.</p>
+        <p class="letter-teaser">Escrevi essas palavras pensando em nós. Quero que você leia com calma, como se eu estivesse aí, falando tudo isso pertinho de você.</p>
         <button class="button" id="openLetter" type="button" aria-expanded="false" aria-controls="letterText">Abrir minha carta <span>♥</span></button>
         <article class="letter-text" id="letterText" hidden>
-          <h3>❤️ Nossa história: Eu, você e os planos de Deus.</h3>
-          <p>Minha Pam, se eu pudesse escolher uma maneira de começar essa história, seria dizendo que nem sempre as coisas acontecem da maneira que imaginamos, mas Deus sabe exatamente o que faz.</p>
+          <h3>❤️ Nossa história: eu, você e os planos de Deus.</h3>
+          <p>Minha Pam, se eu pudesse escolher uma maneira de começar essa história, seria dizendo que nem sempre as coisas acontecem da maneira que a gente imagina, mas eu acredito que Deus sabe exatamente o que faz.</p>
           <p>Quando olho para trás e lembro de tudo o que vivemos, percebo quantas coisas aconteceram até chegarmos aqui. Nossa história teve momentos lindos, momentos de dúvidas, afastamentos e sentimentos que, mesmo com o passar do tempo, nunca foram simplesmente esquecidos.</p>
-          <p>Passamos por uma fase em que tínhamos um ao outro, mas ainda não éramos oficialmente aquilo que talvez desejássemos ser. Foram meses de conversas, carinho e momentos especiais, mas também de situações que acabaram nos afastando.</p>
-          <p>Em determinado momento, nossos caminhos seguiram direções diferentes. Confesso que tive meus receios, minhas inseguranças e até medo de tentar novamente. Eu tinha meus sonhos, meus objetivos e muitas coisas passando pela cabeça. Mas, de alguma forma, nossa história ainda tinha algo a ser vivido.</p>
+          <p>Passamos por uma fase em que tínhamos um ao outro, mas ainda não éramos oficialmente aquilo que talvez desejássemos ser. Foram conversas, carinho e momentos especiais, mas também situações que acabaram nos afastando.</p>
+          <p>Em determinado momento, nossos caminhos seguiram direções diferentes. Eu tive meus receios, minhas inseguranças e até medo de tentar novamente. Tinha meus sonhos, meus objetivos e muitas coisas passando pela cabeça. Mas, de alguma forma, nossa história ainda tinha algo a ser vivido.</p>
           <p>E então você voltou a se aproximar. Voltamos a conversar, a demonstrar nossos sentimentos e a enxergar uma nova possibilidade para nós dois. Você demonstrou que queria fazer diferente, que ainda acreditava na gente e que desejava viver aquilo que antes não conseguimos construir.</p>
           <p>Foi quando comecei a entender que talvez merecêssemos uma nova oportunidade.</p>
-          <p>E um dos momentos mais importantes dessa nova fase foi quando fui até sua casa, conheci sua mãe e seu pai e tive a oportunidade de conversar com eles. Para mim, aquilo significava muito, pois eu não queria apenas fazer parte da sua vida escondido. Queria fazer tudo da maneira certa, com respeito, sinceridade e boas intenções.</p>
-          <p>E hoje estamos aqui, minha menina! Depois de tantas voltas, finalmente podemos dizer que somos NAMORADOS! ❤️</p>
-          <p>Quero que você saiba que não estou entrando nessa relação pensando somente nos momentos felizes. Quero estar presente quando você sorrir, quando precisar de apoio, quando tiver medo e quando as coisas não saírem como planejamos. Quero ser seu companheiro, seu incentivador e alguém em quem você possa confiar.</p>
-          <p>Também quero que você faça parte dos meus sonhos. Quero continuar correndo atrás da minha música, conquistando meus objetivos e levando o nome Adriel Santana cada vez mais longe, mas quero ter você ao meu lado, compartilhando minhas vitórias e também os desafios dessa caminhada.</p>
-          <p>Acima de tudo, quero que Deus seja o centro do nosso relacionamento. Que Ele guie nossas escolhas, proteja nossa união e nos dê sabedoria para enfrentar qualquer dificuldade. Não quero um relacionamento perfeito aos olhos das pessoas, quero um relacionamento abençoado por Deus, construído com amor, respeito, fidelidade e compreensão.</p>
+          <p>Um dos momentos importantes dessa nova fase foi quando fui até sua casa, conheci sua mãe e seu pai e tive a oportunidade de conversar com eles. Para mim, aquilo significava muito. Eu não queria apenas fazer parte da sua vida escondido. Queria fazer tudo da maneira certa, com respeito, sinceridade e boas intenções.</p>
+          <p>E hoje estamos aqui, minha menina! Depois de tantas voltas, podemos dizer que somos NAMORADOS! ❤️</p>
+          <p>Quero que você saiba que não estou nessa relação pensando somente nos momentos felizes. Quero estar presente quando você sorrir, quando precisar de apoio, quando tiver medo e quando as coisas não saírem como planejamos. Quero ser seu companheiro, seu incentivador e alguém em quem você possa confiar.</p>
+          <p>Também quero que você faça parte dos meus sonhos. Quero continuar correndo atrás dos meus objetivos, conquistando minhas coisas e levando meus projetos cada vez mais longe, mas quero ter você ao meu lado, compartilhando minhas vitórias e também os desafios dessa caminhada.</p>
+          <p>Acima de tudo, quero que Deus seja o centro do nosso relacionamento. Que Ele guie nossas escolhas, proteja nossa união e nos dê sabedoria para enfrentar as dificuldades. Não quero um relacionamento perfeito aos olhos das pessoas. Quero algo construído com amor, respeito, fidelidade e compreensão.</p>
           <p>Pam, eu não sei tudo o que o futuro nos reserva, mas sei que quero descobrir cada capítulo ao seu lado. Não quero que os erros do passado definam nosso futuro. Quero que a nossa história seja escrita com novas atitudes, maturidade e muito amor.</p>
-          <p>Que nada e ninguém consiga destruir aquilo que estamos construindo. Que as dificuldades nunca sejam maiores que a nossa vontade de permanecer juntos. Afinal, não se trata apenas de estar apaixonado, mas de escolher um ao outro todos os dias.</p>
+          <p>Que as dificuldades nunca sejam maiores que a nossa vontade de permanecer juntos. Afinal, não se trata apenas de estar apaixonado, mas de escolher um ao outro todos os dias.</p>
           <p><strong>Se um dia você esquecer o quanto é especial para mim, volte aqui e leia tudo novamente.</strong> Lembre-se de que nossa história teve seus altos e baixos, mas hoje temos a oportunidade de escrever um novo começo.</p>
           <p>Eu te amo, minha Pam! Que essa seja apenas a primeira de muitas histórias que ainda vamos viver juntos.</p>
           <p><strong>Eu, você e Deus. Hoje, amanhã e em todos os capítulos que ainda estão por vir. ❤️</strong></p>
@@ -137,7 +180,7 @@
     </section>
   </main>
 
-  <footer>Feito com amor, para guardar a nossa história. <span>♥</span></footer>
+  <footer>Feito por mim, com amor, para guardar a nossa história. <span>♥</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
