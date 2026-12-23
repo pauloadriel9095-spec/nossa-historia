@@ -82,3 +82,53 @@ footer{background:#fbd5e5;color:#71334f}
 @keyframes letterUnfold{0%{opacity:0;transform:rotateX(-18deg) translateY(-20px) scaleY(.75);filter:blur(3px)}65%{opacity:1;transform:rotateX(3deg) translateY(0) scaleY(1.02);filter:blur(0)}100%{opacity:1;transform:rotateX(0) scaleY(1)}}
 @keyframes playerPop{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:700px){.intro-card{border-radius:26px}.envelope:not(.is-open){height:170px}.envelope-front{height:170px}.envelope-flap{height:92px}.letter-text{font-size:15px;padding:27px 20px}.player-wrap{padding:10px;border-radius:15px}}
+
+/* Tipografia mais nítida e confortável, especialmente no celular */
+body{font-size:17px}
+.topbar nav{font-size:14px;gap:clamp(12px,2vw,25px)}
+.hero-copy,.section-lead,.memory-text p,.collage-copy p,.center-heading p,.closing>p:not(.eyebrow){font-size:16px;line-height:1.9}
+.chapter,.eyebrow{font-size:11px;letter-spacing:1.8px}
+.letter-inner{padding:clamp(24px,5vw,62px)}
+.letter-teaser{font-size:16px;line-height:1.85}
+.letter-text{font-family:"DM Sans",sans-serif;font-size:18px;line-height:1.95;color:#47263a;padding:clamp(24px,5vw,48px);overflow-wrap:anywhere}
+.letter-text h3{font-family:"Playfair Display",serif;font-size:clamp(23px,3vw,30px);line-height:1.35;margin:0 0 26px}
+.letter-text p{margin:0 0 22px}
+.letter-text strong{color:#94164f}
+.letter-signoff{font-family:"Playfair Display",serif!important;font-size:21px!important;line-height:1.65}
+.button{font-size:15px;min-height:50px}
+.music-card>p:not(.chapter){font-size:15px;line-height:1.8}
+.photo-grid figcaption{font-size:16px}
+@media(max-width:700px){
+ .topbar{height:auto;min-height:62px;padding:10px 4vw;gap:8px;align-items:center}
+ .topbar nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px 12px;font-size:11px;line-height:1.5}
+ .brand{flex:0 0 auto;font-size:22px}
+ .section-wrap{width:min(91vw,560px)}
+ .hero{min-height:570px;padding:76px 20px}
+ .hero h1{font-size:clamp(58px,15vw,86px);line-height:1.02}
+ .hero-copy{font-size:15px}
+ .intro{padding:66px 0 24px}
+ .intro h2,.memory h2,.collage-copy h2,.center-heading h2,.closing h2,.letter h2{font-size:clamp(35px,9vw,46px)}
+ .memory,.collage-section{padding:34px 0;gap:22px}
+ .memory-photo,.memory-photo img{min-height:280px;max-height:440px}
+ .memory-text p,.collage-copy p,.center-heading p,.closing>p:not(.eyebrow){font-size:15px;line-height:1.85}
+ .photo-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .photo-grid img{height:clamp(190px,58vw,290px)}
+ .photo-grid figure.wide{max-width:100%}
+ .photo-grid figure.wide img{height:clamp(240px,70vw,340px)}
+ .photo-grid figcaption{font-size:14px;line-height:1.5}
+ .music-grid{grid-template-columns:1fr}
+ .music-card{padding:25px}
+ .music-card h3{font-size:25px}
+ .letter{padding-bottom:55px}
+ .letter-inner{padding:25px 17px;border-radius:14px}
+ .letter-inner:before{inset:7px}
+ .letter-text{font-size:16.5px;line-height:1.85;padding:24px 18px;border-radius:12px}
+ .letter-text p{margin-bottom:19px}
+ .letter-text h3{font-size:23px}
+ .letter-signoff{font-size:19px!important}
+ #openLetter{width:100%;max-width:280px}
+ .envelope:not(.is-open){height:155px}
+ .envelope-front{height:155px}
+ .envelope-flap{height:84px}
+}
+@media(max-width:370px){.topbar nav{gap:4px 8px;font-size:10px}.brand{font-size:20px}.letter-text{font-size:15.5px;padding:20px 15px}}
