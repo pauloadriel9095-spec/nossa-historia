@@ -33,21 +33,31 @@ closePlayer.addEventListener("click",()=>{
   playerWrap.hidden=true;
 });
 
+let letterPlaceholder=null;
 function closeLetter(){
+  letter.classList.remove("is-modal-open","is-opening");
   letter.setAttribute("hidden","");
-  letter.classList.remove("is-opening");
+  if(letterPlaceholder&&letterPlaceholder.parentNode){
+    letterPlaceholder.parentNode.insertBefore(letter,letterPlaceholder);
+    letterPlaceholder.remove();
+    letterPlaceholder=null;
+  }
   envelope.classList.remove("is-open");
   document.body.classList.remove("letter-reading");
   openButton.setAttribute("aria-expanded","false");
   openButton.innerHTML='Abrir minha carta <span>♥</span>';
 }
 function openLetter(){
+  if(!letterPlaceholder){
+    letterPlaceholder=document.createComment("posição original da carta");
+    letter.parentNode.insertBefore(letterPlaceholder,letter);
+  }
+  document.body.appendChild(letter);
   envelope.classList.add("is-open");
   letter.removeAttribute("hidden");
+  letter.classList.add("is-modal-open");
   document.body.classList.add("letter-reading");
-  letter.classList.remove("is-opening");
-  void letter.offsetWidth;
-  letter.classList.add("is-opening");
+  letter.scrollTop=0;
   openButton.setAttribute("aria-expanded","true");
   openButton.innerHTML='Fechar minha carta <span>♡</span>';
 }
