@@ -12,14 +12,16 @@ const closePlayer=document.getElementById("closePlayer");
 enterButton.addEventListener("click",()=>{
   introScreen.classList.add("is-hidden");
   document.body.classList.remove("locked");
+  // O clique em "Entrar" é a interação do visitante que permite tentar iniciar o áudio.
+  playTrack("YH_uPZDgAiQ",66,"Amar você ❤️",false);
 });
 
-function playTrack(id,start,title){
+function playTrack(id,start,title,scroll=true){
   const params=new URLSearchParams({autoplay:"1",start:String(start),rel:"0",playsinline:"1"});
   musicPlayer.src="https://www.youtube-nocookie.com/embed/"+id+"?"+params.toString();
   nowPlaying.textContent=title;
   playerWrap.hidden=false;
-  playerWrap.scrollIntoView({behavior:"smooth",block:"center"});
+  if(scroll) playerWrap.scrollIntoView({behavior:"smooth",block:"center"});
 }
 document.querySelectorAll(".music-button").forEach(button=>{
   button.addEventListener("click",()=>{
